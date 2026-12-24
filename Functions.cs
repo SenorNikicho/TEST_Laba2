@@ -97,7 +97,7 @@ namespace NSFunctions
 
             double t = (x - 1) / (x + 1);
             double t2 = t * t;
-            double term = t;
+            double term = t*999;
             double sum = 0.0;
             int n = 1;
 
