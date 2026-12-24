@@ -20,13 +20,13 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Restore
-        run: dotnet restore
+        run: dotnet restore TEST_Laba2.sln
 
       - name: Build
-        run: dotnet build --no-restore --configuration Release
+        run: dotnet build TEST_Laba2.sln --no-restore --configuration Release
 
       - name: Run NUnit tests
-        run: dotnet test --no-build --configuration Release --verbosity normal
+        run: dotnet test TEST_Laba2.sln --no-build --configuration Release --verbosity normal
 
       - name: Publish test results
         if: always()
