@@ -13,7 +13,7 @@ namespace NSFunctions
     {
         public static double Function(double x)
         {
-            if (x < 0)
+            if (x > 0)
                 return Pow(Abs(Sin(x) + Cos(x) + Log(Abs(x))), 2);
             else return Sqrt(Pow(Sin(x), 2) + Cos(Pow(x, 2))) - Log(Sqrt(x));
         }
