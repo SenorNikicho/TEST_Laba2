@@ -1,7 +1,7 @@
 /*
  
-f(x) =  { |sin(x) + cos(x) + ln(|x|)|^2             ≈—À» x < 0,
-        { sqrt(sin^2(x) + cos(x^2)) - ln(sqrt(x))   ≈—À» x >= 0
+f(x) =  { |sin(x) + cos(x) + ln(|x|)|^2             √Ö√ë√ã√à x < 0,
+        { sqrt(sin^2(x) + cos(x^2)) - ln(sqrt(x))   √Ö√ë√ã√à x >= 0
 
 */
 
@@ -13,7 +13,7 @@ namespace NSFunctions
     {
         public static double Function(double x)
         {
-            if (x < 0)
+            if (x > 0)
                 return Pow(Abs(Sin(x) + Cos(x) + Log(Abs(x))), 2);
             else return Sqrt(Pow(Sin(x), 2) + Cos(Pow(x, 2))) - Log(Sqrt(x));
         }
@@ -22,7 +22,7 @@ namespace NSFunctions
         {
             if (n < 0)
             {
-                if (x == 0) throw new ArgumentException("‘ÛÌÍˆËˇ ÌÂ ÓÔÂ‰ÂÎˇÂÚÒˇ");
+                if (x == 0) throw new ArgumentException("√î√≥√≠√™√∂√®√ø √≠√• √Æ√Ø√∞√•√§√•√´√ø√•√≤√±√ø");
                 return 1 / Pow(x, -n);
             }
             if (n == 0) return 1;
@@ -37,7 +37,7 @@ namespace NSFunctions
 
         public static double Sqrt(double x, double precision = 1e-10)
         {
-            if (x < 0) throw new ArgumentException("‘ÛÌÍˆËˇ ÌÂ ÓÔÂ‰ÂÎˇÂÚÒˇ");
+            if (x < 0) throw new ArgumentException("√î√≥√≠√™√∂√®√ø √≠√• √Æ√Ø√∞√•√§√•√´√ø√•√≤√±√ø");
             if (x == 0) return 0;
             double y = x > 1 ? x : 1;
             while (true)
@@ -93,7 +93,7 @@ namespace NSFunctions
 
         public static double Log(double x, double precision = 1e-10)
         {
-            if (x <= 0) throw new ArgumentException("‘ÛÌÍˆËˇ ÌÂ ÓÔÂ‰ÂÎˇÂÚÒˇ");
+            if (x <= 0) throw new ArgumentException("√î√≥√≠√™√∂√®√ø √≠√• √Æ√Ø√∞√•√§√•√´√ø√•√≤√±√ø");
 
             double t = (x - 1) / (x + 1);
             double t2 = t * t;
