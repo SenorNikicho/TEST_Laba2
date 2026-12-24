@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoftTest_Laba1", "SoftTest_Laba1.csproj", "{967DA160-0579-4463-8BE3-E9FDC3A0433F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{967DA160-0579-4463-8BE3-E9FDC3A0433F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{967DA160-0579-4463-8BE3-E9FDC3A0433F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{967DA160-0579-4463-8BE3-E9FDC3A0433F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{967DA160-0579-4463-8BE3-E9FDC3A0433F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {12BE96F1-07F7-437C-82A0-C0A51258F609}
+	EndGlobalSection
+EndGlobal
